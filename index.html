@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sachin | Professional Portfolio</title>
+    <meta name="description" content="Professional portfolio showcasing projects, education, and certifications.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div id="app">
+        <!-- Navigation -->
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <a href="#home" class="nav-link" data-target="home">Sachin.D</a>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link active" data-target="home">Home</a></li>
+                    <li><a href="#about" class="nav-link" data-target="about">About</a></li>
+                    <li><a href="#projects" class="nav-link" data-target="projects">Projects</a></li>
+                    <li><a href="#education" class="nav-link" data-target="education">Education</a></li>
+                    <li><a href="#certifications" class="nav-link" data-target="certifications">Certifications</a></li>
+                    <li><button id="theme-toggle" aria-label="Toggle Theme"
+                            style="background: none; border: none; cursor: pointer; color: var(--lightest-slate); font-size: 18px; margin-left: 15px; padding: 10px;"><i
+                                class="fas fa-moon"></i></button></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+
+        <main class="content-area">
+            <!-- Home Section -->
+            <section id="home" class="page-section active">
+                <div class="hero-container">
+                    <div class="hero-text fade-in-up">
+                        <p class="greeting">Hi, my name is</p>
+                        <h1 class="name">Sachin.D</h1>
+                        <h2 class="title">I build things for the web.</h2>
+                        <p class="summary">
+                            I'm a passionate developer focused on building exceptional digital experiences. Currently,
+                            I'm focused on building accessible, human-centered products.
+                        </p>
+                        <div class="hero-actions">
+                            <a href="assets/resume.pdf" target="_blank" class="btn btn-primary"><i
+                                    class="fas fa-file-pdf"></i> View Resume</a>
+                            <a href="mailto:kdsachin2006@gmail.com" class="btn btn-outline"><i
+                                    class="fas fa-envelope"></i>
+                                kdsachin2006@gmail.com</a>
+                            <a href="tel:7019358376" class="btn btn-outline"><i class="fas fa-phone"></i>
+                                7019358376</a>
+                        </div>
+                    </div>
+                    <div class="hero-image-wrapper fade-in-up" style="animation-delay: 0.2s;">
+                        <div class="hero-image">
+                            <img src="assets/profile.jpeg" alt="Sachin Profile Picture"
+                                onerror="this.src='https://via.placeholder.com/300x300/112240/64ffda?text=Profile'">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- About Section -->
+            <section id="about" class="page-section hidden">
+                <h2 class="section-heading"><span class="heading-number">01.</span> About Me</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>Hello! My name is Sachin and I enjoy creating things that live on the internet. My interest
+                            in development started back when I decided to try editing custom Tumblr themes — turns out
+                            hacking together HTML & CSS taught me a lot about web development!</p>
+                        <p>Fast-forward to today, and I've had the privilege of working on diverse projects. My main
+                            focus these days is building accessible, inclusive products and digital experiences.</p>
+                        <p>Here are a few technologies I've been working with recently:</p>
+                        <ul class="skills-list">
+                            <li>JavaScript (ES6+)</li>
+                            <li>HTML & CSS</li>
+                            <li>Python</li>
+                            <li>SQL</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Projects Section -->
+            <section id="projects" class="page-section hidden">
+                <h2 class="section-heading"><span class="heading-number">02.</span> Some Things I've Built</h2>
+                <div class="projects-grid">
+                    <!-- Project Card 1 -->
+                    <div class="project-card">
+                        <div class="project-content">
+                            <div class="project-overline">Featured Project</div>
+                            <h3 class="project-title"><a href="#">E-Commerce Platform</a></h3>
+                            <div class="project-description">
+                                <p>A beautiful e-commerce web application with a comprehensive dashboard, secure
+                                    payments, and inventory management. Designed with user experience in mind.</p>
+                            </div>
+                            <ul class="project-tech-list">
+                                <li>HTML & CSS</li>
+                                <li>JavaScript</li>
+                            </ul>
+                            <div class="project-links">
+                                <a href="#" aria-label="GitHub Link"><i class="fab fa-github"></i></a>
+                                <a href="#" aria-label="External Link"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Project Card 2 -->
+                    <div class="project-card">
+                        <div class="project-content">
+                            <div class="project-overline">Featured Project</div>
+                            <h3 class="project-title"><a href="#">Portfolio V1</a></h3>
+                            <div class="project-description">
+                                <p>My first portfolio site built with pure HTML, CSS, and vanilla JavaScript. Focuses on
+                                    minimal design and fast load times.</p>
+                            </div>
+                            <ul class="project-tech-list">
+                                <li>HTML</li>
+                                <li>CSS</li>
+                                <li>JavaScript</li>
+                            </ul>
+                            <div class="project-links">
+                                <a href="#" aria-label="GitHub Link"><i class="fab fa-github"></i></a>
+                                <a href="#" aria-label="External Link"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Education Section -->
+            <section id="education" class="page-section hidden">
+                <h2 class="section-heading"><span class="heading-number">03.</span> Education</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">2023 - 2026</div>
+                            <h3 class="timeline-title">Bachelor of Computer application</h3>
+                            <h4 class="timeline-subtitle"> Tumkur University </h4>
+                            <p>Focused on Software Engineering, Data Structures, and Algorithms. Graduated with honors.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">2021 - 2023</div>
+                            <h3 class="timeline-title">Higher Secondary Education</h3>
+                            <h4 class="timeline-subtitle">goverment boys colleage</h4>
+                            <p>commerce</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Certifications Section -->
+            <section id="certifications" class="page-section hidden">
+                <h2 class="section-heading"><span class="heading-number">04.</span> Certifications</h2>
+                <p class="section-desc">Here are some of the professional certifications I have earned.</p>
+                <div class="cert-grid">
+                    <!-- Cert 1 -->
+                    <div class="cert-card">
+                        <div class="cert-icon"><i class="fas fa-award"></i></div>
+                        <h3 class="cert-title">Ethical hacking Certificate</h3>
+                        <p class="cert-issuer">Professional Certificate</p>
+                        <p class="cert-date">Issued: 2024</p>
+                        <div class="cert-actions">
+                            <a href="assets/111.s.pdf" target="_blank" class="btn btn-outline btn-sm">View
+                                Certificate</a>
+                        </div>
+                    </div>
+                    <!-- Cert 2 -->
+                    <div class="cert-card">
+                        <div class="cert-icon"><i class="fas fa-award"></i></div>
+                        <h3 class="cert-title">greeting ai content creation</h3>
+                        <p class="cert-issuer">Professional Certificate</p>
+                        <p class="cert-date">Issued: 2025</p>
+                        <div class="cert-actions">
+                            <a href="assets/111111.sd.pdf" target="_blank" class="btn btn-outline btn-sm">View
+                                Certificate</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <div class="footer-content">
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-github"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+                <p>Designed & Built by Sachin</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
